@@ -28,24 +28,19 @@
         <a class="button" href="#focus">Explore my focus <span>+</span></a>
         <div class="hero-tags"><span>Kubernetes</span><span>DevSecOps</span><span>Platform Engineering</span></div>
       </div>
-      <figure class="service-map" data-view="upload" aria-labelledby="map-title">
-        <figcaption><small>System sketch / 01</small><h2 id="map-title">An upload, from request to runtime.</h2></figcaption>
-        <div class="map-runtime">
-          <small>Platform engineering</small><strong>Kubernetes on EC2</strong>
-          <div class="map-path" aria-label="Upload processing order" role="group">
-            <b>Upload API</b><i aria-hidden="true">→</i><b>Job queue</b><i aria-hidden="true">→</i><b class="map-worker">Thumbnail worker</b>
+      <figure class="service-map" aria-labelledby="map-title">
+        <figcaption><small>Architecture sketch / 01</small><h2 id="map-title">Inside an application stack.</h2></figcaption>
+        <div class="stack-grid">
+          <div class="stack-layer app-layer"><small>02 / Application</small><h3>Microservice containers</h3>
+            <ul class="containers"><li>Upload API</li><li>Thumbnail worker</li><li>Image catalog</li></ul>
           </div>
+          <div class="stack-tools"><h3>CI/CD pipeline</h3><ol><li>Test code</li><li>Build image</li><li>Run security scans</li><li>Deploy &amp; run</li></ol></div>
+          <span class="stack-link">↓ Runs on</span>
+          <div class="stack-layer base-layer"><small>01 / Platform</small><h3>Kubernetes cluster</h3><div class="node-rack" aria-hidden="true"><i></i><i></i><i></i></div><p>EC2 worker nodes</p></div>
+          <div class="stack-tools"><h3>Platform configuration</h3><dl><dt>Terraform</dt><dd>Provision infrastructure</dd><dt>Ansible</dt><dd>Configure hosts</dd><dt>Helm</dt><dd>Install cluster add-ons</dd></dl></div>
         </div>
-        <div class="map-release"><small>CI/CD · worker release</small><div>Commit → Test → Build image → Roll out</div></div>
-        <div class="map-controls" role="group" aria-label="Explore the service" hidden>
-          <button type="button" data-lens="upload" aria-pressed="true">Follow an upload</button>
-          <button type="button" data-lens="platform" aria-pressed="false">Explore the platform</button>
-          <button type="button" data-lens="release" aria-pressed="false">Deploy a change</button>
-        </div>
-        <div class="map-note" aria-live="polite" aria-atomic="true"><strong>Application system design</strong><p>The API queues a job and returns a receipt. The worker creates the thumbnail without making the uploader wait.</p></div>
       </figure>
     </section>
-    <div class="principle-strip"><div class="wrap"><span>Thoughtful software.</span><span class="strip-asterisk">✳</span><span>Clear, useful systems.</span><span class="strip-asterisk">✳</span><span>Room to keep learning.</span></div></div>
     <section id="about" class="about wrap section-space"><div><p class="eyebrow">A little about me</p><h2>The space between<br>building and <em>running.</em></h2></div><div class="about-copy"><p>I’m Cameron Long, a software engineer with a primary focus on Kubernetes and DevSecOps.</p><p>This is my personal website where I share a little about my career and what I like to do outside of work.</p></div></section>
     <section id="focus" class="focus wrap section-space"><div class="section-top"><div><p class="eyebrow">What I work on</p><h2>Under the hood.</h2></div><p>The layers that turn an application<br>into a dependable system.</p></div>
       <div class="focus-list">
