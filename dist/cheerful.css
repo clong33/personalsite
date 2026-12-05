@@ -1,3 +1,18 @@
+.hobbies { border-top: 1px solid var(--line); }
+.hobby-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2.4vw, 32px); }
+.hobby-heading { align-self: center; }
+.hobby-gallery figure { margin: 0; }
+.hobby-lead { grid-column: span 2; }
+.hobby-gallery img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.hobby-gallery figcaption { margin-top: 8px; font-weight: 500; }
+@media (max-width: 640px) {
+  .hobby-gallery { grid-template-columns: 1fr; row-gap: 24px; }
+  .hobby-lead { grid-column: auto; }
+}
+@media (max-width: 440px) {
+  .header.wrap { flex-wrap: wrap; height: auto; padding-block: 12px; }
+  .header.wrap nav { flex-basis: 100%; }
+}
 /* Brighter surfaces, softer shapes, and conversational typography. */
 .brand{font-size:21px;letter-spacing:-.6px}
 .brand-role{font-size:14px;letter-spacing:0}
